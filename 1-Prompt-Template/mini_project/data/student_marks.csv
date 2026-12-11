@@ -1,0 +1,61 @@
+student_id,name,subject,internal_marks,external_marks,attendance_pct
+S001,Arun,Python,35,27,61
+S001,Arun,Java,38,37,75
+S001,Arun,DBMS,22,28,66
+S001,Arun,Computer Networks,36,54,65
+S001,Arun,Mathematics,33,47,62
+S001,Arun,AI,15,25,73
+S002,Priya,Python,22,52,98
+S002,Priya,Java,15,55,72
+S002,Priya,DBMS,37,54,86
+S002,Priya,Computer Networks,22,48,97
+S002,Priya,Mathematics,23,20,70
+S002,Priya,AI,37,47,81
+S003,Rahul,Python,23,29,73
+S003,Rahul,Java,39,41,66
+S003,Rahul,DBMS,17,44,66
+S003,Rahul,Computer Networks,26,42,98
+S003,Rahul,Mathematics,23,22,89
+S003,Rahul,AI,32,27,84
+S004,Divya,Python,17,55,78
+S004,Divya,Java,35,59,83
+S004,Divya,DBMS,33,32,64
+S004,Divya,Computer Networks,16,34,78
+S004,Divya,Mathematics,17,34,66
+S004,Divya,AI,27,37,89
+S005,Kavin,Python,35,43,70
+S005,Kavin,Java,26,42,73
+S005,Kavin,DBMS,36,37,64
+S005,Kavin,Computer Networks,34,60,70
+S005,Kavin,Mathematics,32,35,70
+S005,Kavin,AI,29,44,77
+S006,Sneha,Python,35,55,74
+S006,Sneha,Java,36,40,63
+S006,Sneha,DBMS,22,22,80
+S006,Sneha,Computer Networks,27,37,64
+S006,Sneha,Mathematics,21,56,80
+S006,Sneha,AI,21,51,85
+S007,Vijay,Python,35,49,69
+S007,Vijay,Java,23,28,75
+S007,Vijay,DBMS,38,55,94
+S007,Vijay,Computer Networks,23,57,87
+S007,Vijay,Mathematics,33,45,83
+S007,Vijay,AI,22,28,92
+S008,Meena,Python,30,25,63
+S008,Meena,Java,18,29,100
+S008,Meena,DBMS,20,47,98
+S008,Meena,Computer Networks,17,44,84
+S008,Meena,Mathematics,34,49,93
+S008,Meena,AI,23,55,60
+S009,Ajay,Python,36,27,94
+S009,Ajay,Java,39,37,81
+S009,Ajay,DBMS,18,38,87
+S009,Ajay,Computer Networks,20,49,60
+S009,Ajay,Mathematics,38,36,92
+S009,Ajay,AI,39,31,92
+S010,Anu,Python,18,60,79
+S010,Anu,Java,35,52,98
+S010,Anu,DBMS,21,29,83
+S010,Anu,Computer Networks,39,30,94
+S010,Anu,Mathematics,39,53,60
+S010,Anu,AI,34,40,91
