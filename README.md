@@ -2,7 +2,6 @@
 
 ## About Me
 
-## About Me
 
 Hello! My name is Tharunika R. I am a third-year Computer Science and Engineering (CSE) student. I am interested in learning Generative AI, exploring new technologies and understanding how artificial intelligence can solve real-world problems.
 
