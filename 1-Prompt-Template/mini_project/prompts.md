@@ -28,6 +28,27 @@
 
 **Before:** Help the student study better.
 
+
+## Prompt Testing Results
+
+All five prompts were tested using Groq AI with sample student marks.
+
+| Prompt | Testing Result |
+|---|---|
+| Student Performance Analysis | Successful |
+| Identify Weak Subjects | Successful |
+| Performance Improvement Suggestions | Successful |
+| Student Performance Summary | Successful |
+| Personalized Learning Recommendations | Successful |
+
+### Testing Outcome
+
+The Groq AI successfully generated student performance reports, identified weak subjects, provided study suggestions, summarized academic results and created personalized learning plans.
+
+### Conclusion
+
+Testing confirmed that all five prompts generated relevant and useful responses for the Student Performance Insight Assistant.
+
 **After:** Analyze the student's academic performance and suggest a personalized learning plan with subject-wise recommendations and achievable learning goals.
 
 ## Conclusion
